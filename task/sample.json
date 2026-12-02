@@ -1,0 +1,58 @@
+{
+  "pieces": [
+    {
+      "id": "l",
+      "material": "linen",
+      "rect": [
+        0,
+        0,
+        4,
+        2
+      ]
+    },
+    {
+      "id": "s",
+      "material": "silk",
+      "rect": [
+        4,
+        0,
+        6,
+        2
+      ]
+    },
+    {
+      "id": "a",
+      "material": "linen",
+      "rect": [
+        6,
+        2,
+        7,
+        3
+      ]
+    }
+  ],
+  "proposed": {
+    "id": "b",
+    "material": "canvas",
+    "rect": [
+      3,
+      0,
+      5,
+      1
+    ]
+  },
+  "markers": [
+    [
+      3,
+      1
+    ],
+    [
+      4,
+      1
+    ],
+    [
+      6,
+      2
+    ]
+  ]
+}
